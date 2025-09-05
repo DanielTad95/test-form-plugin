@@ -1,0 +1,15 @@
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Node/composer (if later added)
+node_modules/
+vendor/
+composer.lock
+
+# Logs / build
+*.log
+*.cache
+wp-content/uploads/mpg-contact-form/
